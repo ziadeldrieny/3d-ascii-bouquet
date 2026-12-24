@@ -31,11 +31,11 @@ videos of @halilcolak.dev and @larpmde.
 pip install numpy pygame
 python bouquet_gui_v8.py
 ```
-On Windows you can also double-click `run-bouquet-gui-v7.bat`.
+On Windows you can also double-click `run-bouquet-gui-v8.bat`.
 
 Keys: `F` fullscreen, `M` mute, `q` / `Esc` quit.
 
 ## Files
-- `bouquet_v5.py` - scene, shading, timeline, springs (core)
+- `bouquet_v8.py` - scene, shading, timeline, springs (core)
 - `bouquet_gui_v8.py` - landscape window, renderer, code pane, sound
 - `bouquet_sound.wav` - generated 15 s ambient loop (regenerated on run)
